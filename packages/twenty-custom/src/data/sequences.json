@@ -1,0 +1,98 @@
+{
+  "sequences": {
+    "seq_b2b_default": {
+      "id": "seq_b2b_default",
+      "name": "B2B Nurture - Phòng khám thú y",
+      "trigger": "lead_created",
+      "enabled": true,
+      "enrolledCount": 2,
+      "createdAt": "2026-08-17T10:41:40.203Z",
+      "steps": [
+        {
+          "stepNo": 1,
+          "templateId": "tpl_welcome",
+          "delayHours": 0,
+          "subject": "Cảm ơn bạn quan tâm VinPeti"
+        },
+        {
+          "stepNo": 2,
+          "templateId": "tpl_b2b_followup",
+          "delayHours": 24,
+          "subject": "Bạn đã có sẵn sàng quản lý phòng khám tốt hơn?"
+        },
+        {
+          "stepNo": 3,
+          "templateId": "tpl_b2b_case",
+          "delayHours": 72,
+          "subject": "Phòng khám X tiết kiệm 10h/tuần với VinPeti"
+        },
+        {
+          "stepNo": 4,
+          "templateId": "tpl_b2b_demo",
+          "delayHours": 168,
+          "subject": "15 phút demo - thấy ngay lợi ích"
+        },
+        {
+          "stepNo": 5,
+          "templateId": "tpl_b2b_offer",
+          "delayHours": 336,
+          "subject": "Ưu đãi dùng thử 30 ngày - chỉ tuần này"
+        }
+      ]
+    }
+  },
+  "enrollments": [
+    {
+      "id": "enr_1786963358851_6l30",
+      "sequenceId": "seq_b2b_default",
+      "contactName": "BS Lê Quang",
+      "email": "sales1@example.com",
+      "variables": {
+        "name": "BS Lê Quang",
+        "email": "sales1@example.com",
+        "phone": "0912345678",
+        "clinic": "PK Thú Y 4 Chan",
+        "contactId": null,
+        "ten": "BS Lê Quang",
+        "cong_ty": "VinPeti"
+      },
+      "currentStep": 2,
+      "enrolledAt": "2026-08-17T10:42:38.851Z",
+      "nextFireAt": "2026-08-18T12:20:47.984Z",
+      "status": "active",
+      "history": [
+        {
+          "stepNo": 1,
+          "sentAt": "2026-08-17T12:20:47.984Z",
+          "success": true
+        }
+      ]
+    },
+    {
+      "id": "enr_1786969275412_g7p6",
+      "sequenceId": "seq_b2b_default",
+      "contactName": "BS Test",
+      "email": "test1@vinpeti.vn",
+      "variables": {
+        "name": "BS Test",
+        "email": "test1@vinpeti.vn",
+        "phone": "0901234567",
+        "clinic": "",
+        "contactId": null,
+        "ten": "BS Test",
+        "cong_ty": "VinPeti"
+      },
+      "currentStep": 1,
+      "enrolledAt": "2026-08-17T12:21:15.412Z",
+      "nextFireAt": null,
+      "status": "failed",
+      "history": [
+        {
+          "stepNo": 1,
+          "sentAt": "2026-08-17T17:54:48.464Z",
+          "success": false
+        }
+      ]
+    }
+  ]
+}

@@ -17,6 +17,11 @@
       "command": "npx",
       "args": ["-y", "@upstash/context7-mcp"],
       "env": {}
+    },
+    "vinpeti-crm": {
+      "type": "http",
+      "url": "https://api.vinpeti.com/mcp",
+      "headers": { "Authorization": "Bearer ${MCP_API_KEY}" }
     }
   }
 }

@@ -1,0 +1,50 @@
+{
+  "products": {
+    "local_1786961529115": {
+      "twentyId": "local_1786961529115",
+      "name": "Vaccine dại",
+      "sku": "SKU-529115",
+      "price": 150000,
+      "cost": 90000,
+      "stockQty": 28,
+      "reorderPoint": 3,
+      "category": "Vaccine",
+      "unit": "liều",
+      "updatedAt": "2026-08-17T10:12:09.143Z"
+    }
+  },
+  "lots": [
+    {
+      "id": "lot_1786961529136_sd92",
+      "productId": "local_1786961529115",
+      "batchNo": "L2026A",
+      "quantity": 20,
+      "expiryDate": "2026-12-31",
+      "cost": 85000,
+      "receivedAt": "2026-08-17T10:12:09.136Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_1786961529146_d9d6",
+      "twentyDealId": null,
+      "contactId": null,
+      "customerName": "Trần Thị B",
+      "items": [
+        {
+          "productId": "local_1786961529115",
+          "name": "Vaccine dại",
+          "qty": 2,
+          "unitPrice": 150000,
+          "unitCost": 90000
+        }
+      ],
+      "total": 300000,
+      "totalCost": 180000,
+      "profit": 120000,
+      "status": "paid",
+      "note": "",
+      "createdAt": "2026-08-17T10:12:09.146Z"
+    }
+  ]
+}
